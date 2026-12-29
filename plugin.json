@@ -1,0 +1,15 @@
+{
+  "name": "saas-core",
+  "displayName": "SaaS Core SDK & Platform",
+  "description": "Design, build, configure, and verify multi-tenant apps on SaaS Core & @saas/ds: Brand DNA UI primitives, ES256 auth & multi-method MFA, 3D RBAC, billing, workspaces, push notifications, AI gateway, managed connections, and nonprod site provisioning.",
+  "version": "1.0.0",
+  "author": "Holman Technologies",
+  "homepage": "https://github.com/shawnholman/saas-core-plugin#readme",
+  "repository": "https://github.com/shawnholman/saas-core-plugin",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Build a new app with login, invitable workspaces, and a custom @saas/ds Brand DNA UI",
+    "Configure and verify the staging environment for this site on SaaS Core",
+    "Audit this repo's SaaS Core & @saas/ds integration against the SDK contracts"
+  ]
+}

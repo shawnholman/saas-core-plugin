@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "saas-core": {
+      "url": "${SAAS_CORE_CP_URL}/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SAAS_AUTOMATION_TOKEN}"
+      },
+      "variables": [
+        {
+          "name": "SAAS_CORE_CP_URL",
+          "title": "SaaS Core Control Plane URL",
+          "description": "Base URL of your SaaS Core Control Plane without trailing slash (default: https://saas.holmantechnologies.com, or your staging/local URL such as http://127.0.0.1:8003)."
+        },
+        {
+          "name": "SAAS_AUTOMATION_TOKEN",
+          "title": "SaaS Core Automation Token",
+          "description": "Nonprod Platform Automation Token minted from Console (/console/account or Create Site -> Build with AI Agent).",
+          "link": "https://saas.holmantechnologies.com/console/account"
+        }
+      ]
+    }
+  }
+}

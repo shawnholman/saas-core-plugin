@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="SaaS Core">
+  <defs>
+    <linearGradient id="saasCoreGrad" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="100" height="100" rx="22" fill="url(#saasCoreGrad)"/>
+  <path d="M64 32L94 47L64 62L34 47L64 32Z" fill="#FFFFFF"/>
+  <path d="M34 64L64 79L94 64" fill="none" stroke="#DBEAFE" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34 81L64 96L94 81" fill="none" stroke="#93C5FD" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

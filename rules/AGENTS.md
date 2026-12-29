@@ -1,0 +1,7 @@
+# SaaS Core MCP Bootstrap
+
+Before designing, coding, or configuring any application backed by SaaS Core, run an **Upfront Setup Preflight**:
+
+1. **Verify `saas-core` MCP connectivity first**: if missing or returning `401`/`403`, walk the user step-by-step through enabling the plugin and setting `SAAS_CORE_CP_URL` (default `https://saas.holmantechnologies.com`, or their staging/local URL without trailing slash) and a nonprod `SAAS_AUTOMATION_TOKEN` from Console (`https://saas.holmantechnologies.com/console/account`).
+2. **Upfront SDK & registry preflight** (for new-app, scaffolding, `saas-ds`, or setup requests — *before* discovery, Stage 1 Studio, or code generation): load `saas_get_pillar_guide(pillar="app-scaffolding")` live from `/mcp` and verify `saas-client`, `saas-telemetry`, `saas-ds`, and `@saas/*` (or `saas-core/saas-php`) installation & registry access immediately, guiding any auth fixes first. Skip local package checks only for pure Control Plane ops (e.g., staging config or readiness audits).
+- **Live contracts & guardrails**: load `saas://skills/saas-core/SKILL.md` (`saas_get_pillar_guide(pillar="index")`), `saas://skills/saas-ds/SKILL.md` (`saas_ds_get_guide(guide="SKILL.md")`), `saas_sdk_lookup`, and `saas_get_site_schema(section=...)` live from `saas-core` MCP. Never guess SDK symbols or config fields; automation tokens target `dev`/`staging` only (`production` promotion stays human TOTP-gated in Console).
